@@ -18,10 +18,22 @@
 *.hex
 *.map
 
+# Python virtual environments & cache
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
 # Audio datasets & large media files (optional: remove if you want to track small samples)
 *.wav
 *.raw
 *.pcm
+*.mp3
+*.m4a
 records/
 dataset/
 
